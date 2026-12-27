@@ -2,7 +2,7 @@
 
 A two-agent RAG system that answers questions about trade-based money laundering (TBML) from the FATF/Egmont report *Trade-Based Money Laundering: Risk Indicators* (2021). Answers cite the page they came from, and nothing is returned until a human reviewer approves it.
 
-**[Open the notebook](fatf_multi_agent.ipynb)** to read the code with its saved outputs, or [run it in Google Colab](https://colab.research.google.com/github/G0dlike8888/fatf-compliance-advisor/blob/main/fatf_multi_agent.ipynb).
+**[Open the notebook](fatf_multi_agent.ipynb)** to read the code with its saved outputs, or [run it in Google Colab](https://colab.research.google.com/github/denislav-kostov/fatf-compliance-advisor/blob/main/fatf_multi_agent.ipynb).
 
 ## The problem
 
