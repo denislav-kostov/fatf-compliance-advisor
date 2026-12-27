@@ -1,0 +1,9 @@
+# Secrets
+.env
+.env.*
+# The FATF report is downloaded by the user, not redistributed here
+*.pdf
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
